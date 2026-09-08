@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-04-02",
+  "lastUpdated": "2026-09-08",
   "providers": [
     {
       "id": "nuro",
@@ -9,18 +9,62 @@
       "tag": "速度No.1",
       "speedLabel": "最大10Gbps",
       "speedGbps": 10,
-      "feeKodate": 5200,
-      "feeMansion": 2980,
-      "feeLabel": { "kodate": "5,200円〜", "mansion": "2,980円〜" },
-      "contract": "縛りなし",
-      "construction": "44,000円（36ヶ月分割割引で実質無料）",
-      "campaign": "戸建て90,000円・マンション60,000円キャッシュバック",
-      "cashback": "最大90,000円",
-      "features": ["独自回線で超高速", "ゲーム・低遅延に強い", "速度満足度No.1"],
-      "usageScore": { "telework": 5, "game": 5, "video": 5, "cost": 2, "docomo": 2, "au": 2, "softbank": 2 },
-      "areas": ["北海道","宮城県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","山梨県","長野県","静岡県","愛知県","岐阜県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","岡山県","広島県","福岡県","佐賀県","熊本県"],
+      "feeKodate": 5720,
+      "feeMansion": 4730,
+      "feeLabel": {
+        "kodate": "5,720円〜",
+        "mansion": "4,730円〜"
+      },
+      "contract": "36か月（3年単位で自動更新）",
+      "construction": "55,000円（36ヶ月分割割引で実質無料）",
+      "campaign": "戸建て・39戸以下の集合住宅40,000円／40戸以上のマンション30,000円キャッシュバック（2回受取・申請が必要）",
+      "cashback": "戸建て40,000円/マンション30,000円",
+      "features": [
+        "独自回線で超高速",
+        "ゲーム・低遅延に強い",
+        "速度満足度No.1"
+      ],
+      "usageScore": {
+        "telework": 5,
+        "game": 5,
+        "video": 5,
+        "cost": 2,
+        "docomo": 2,
+        "au": 2,
+        "softbank": 2
+      },
+      "areas": [
+        "北海道",
+        "宮城県",
+        "茨城県",
+        "栃木県",
+        "群馬県",
+        "埼玉県",
+        "千葉県",
+        "東京都",
+        "神奈川県",
+        "山梨県",
+        "長野県",
+        "静岡県",
+        "愛知県",
+        "岐阜県",
+        "三重県",
+        "滋賀県",
+        "京都府",
+        "大阪府",
+        "兵庫県",
+        "奈良県",
+        "岡山県",
+        "広島県",
+        "福岡県",
+        "佐賀県",
+        "熊本県"
+      ],
       "areaNote": "提供エリア限定（事前確認が必要）",
-      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQJ+FXXY96+2VMU+63WO2"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQJ+FXXY96+2VMU+63WO2",
+      "adminFee": 6050,
+      "planName": "NURO 光（2026-09-01提供開始の新プラン）",
+      "_note": "2026-09-01提供開始の新プランに更新（2026-09-08）。旧プランの月額5,500/3,850円・CB75,000/45,000円・工事費44,000円は受付終了。正本は data/nuro_fact_table.json"
     },
     {
       "id": "gmobb",
@@ -32,13 +76,28 @@
       "speedGbps": 10,
       "feeKodate": 4818,
       "feeMansion": 3773,
-      "feeLabel": { "kodate": "4,818円", "mansion": "3,773円" },
+      "feeLabel": {
+        "kodate": "4,818円",
+        "mansion": "3,773円"
+      },
       "contract": "縛りなし",
       "construction": "最大26,400円（36回分割割引で実質無料）",
       "campaign": "1ギガ新規42,000円CB・10ギガ新規70,000円CB＋他社違約金補填最大60,000円",
       "cashback": "最大70,000円",
-      "features": ["縛りなし", "途中値上げなし", "10ギガ対応"],
-      "usageScore": { "telework": 4, "game": 4, "video": 4, "cost": 5, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "縛りなし",
+        "途中値上げなし",
+        "10ギガ対応"
+      ],
+      "usageScore": {
+        "telework": 4,
+        "game": 4,
+        "video": 4,
+        "cost": 5,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://gmobb.jp/service/gmohikari/"
@@ -53,13 +112,28 @@
       "speedGbps": 1,
       "feeKodate": 5720,
       "feeMansion": 4400,
-      "feeLabel": { "kodate": "5,720円", "mansion": "4,400円" },
+      "feeLabel": {
+        "kodate": "5,720円",
+        "mansion": "4,400円"
+      },
       "contract": "2年",
       "construction": "22,000円（キャンペーンで実質無料）",
-      "campaign": "GMOとくとくBB経由で最大100,000円CB＋v6プラス対応ルーター無料",
-      "cashback": "最大100,000円",
-      "features": ["全国対応", "ドコモセット割最大1,100円/月", "プロバイダ選べる"],
-      "usageScore": { "telework": 4, "game": 3, "video": 4, "cost": 3, "docomo": 5, "au": 1, "softbank": 1 },
+      "campaign": "GMOとくとくBB経由で1ギガ49,500円・10ギガ53,500円CB＋v6プラス対応ルーター無料",
+      "cashback": "1ギガ49,500円/10ギガ53,500円",
+      "features": [
+        "全国対応",
+        "ドコモセット割最大1,100円/月",
+        "プロバイダ選べる"
+      ],
+      "usageScore": {
+        "telework": 4,
+        "game": 3,
+        "video": 4,
+        "cost": 3,
+        "docomo": 5,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.nttdocomo.co.jp/hikari/"
@@ -74,13 +148,28 @@
       "speedGbps": 1,
       "feeKodate": 5720,
       "feeMansion": 4180,
-      "feeLabel": { "kodate": "5,720円", "mansion": "4,180円" },
+      "feeLabel": {
+        "kodate": "5,720円",
+        "mansion": "4,180円"
+      },
       "contract": "2年",
       "construction": "最大31,680円（実質無料キャンペーン中）",
-      "campaign": "40,000円CB＋1ギガ3ヶ月基本料無料＋他社違約金最大100,000円還元",
-      "cashback": "40,000円",
-      "features": ["全国対応", "おうち割光セット", "Y!mobile割引も対象"],
-      "usageScore": { "telework": 3, "game": 3, "video": 4, "cost": 2, "docomo": 1, "au": 1, "softbank": 5 },
+      "campaign": "1ギガ40,000円・10ギガ50,000円CB＋他社違約金最大100,000円還元",
+      "cashback": "1ギガ40,000円/10ギガ50,000円",
+      "features": [
+        "全国対応",
+        "おうち割光セット",
+        "Y!mobile割引も対象"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 3,
+        "video": 4,
+        "cost": 2,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 5
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.softbank.jp/internet/hikari/"
@@ -95,13 +184,28 @@
       "speedGbps": 1,
       "feeKodate": 5478,
       "feeMansion": 4378,
-      "feeLabel": { "kodate": "5,478円", "mansion": "4,378円" },
+      "feeLabel": {
+        "kodate": "5,478円",
+        "mansion": "4,378円"
+      },
       "contract": "3年",
       "construction": "28,600円（分割割引で実質無料）",
-      "campaign": "最大55,000円CB（クーポン利用で増額あり）",
-      "cashback": "最大55,000円",
-      "features": ["全国対応", "auスマートバリュー対応", "UQモバイル自宅セット割"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 4, "docomo": 1, "au": 3, "softbank": 1 },
+      "campaign": "1ギガ40,000円・10ギガ55,000円CB＋他社違約金最大40,000円還元",
+      "cashback": "1ギガ40,000円/10ギガ55,000円",
+      "features": [
+        "全国対応",
+        "auスマートバリュー対応",
+        "UQモバイル自宅セット割"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 4,
+        "docomo": 1,
+        "au": 3,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://join.biglobe.ne.jp/mobile/hikari/"
@@ -116,13 +220,28 @@
       "speedGbps": 1,
       "feeKodate": 4950,
       "feeMansion": 3850,
-      "feeLabel": { "kodate": "4,950円", "mansion": "3,850円" },
+      "feeLabel": {
+        "kodate": "4,950円",
+        "mansion": "3,850円"
+      },
       "contract": "縛りなし",
       "construction": "無料（工事費・初期費用すべて0円）",
       "campaign": "初月無料＋2〜12ヶ月目まで月額253円割引",
       "cashback": "なし",
-      "features": ["初期費用完全0円", "縛りなし", "解約違約金なし"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 4, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "初期費用完全0円",
+        "縛りなし",
+        "解約違約金なし"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 4,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://bb.excite.co.jp/exmec/"
@@ -137,13 +256,28 @@
       "speedGbps": 10,
       "feeKodate": 5610,
       "feeMansion": 4180,
-      "feeLabel": { "kodate": "5,610円〜", "mansion": "4,180円〜" },
+      "feeLabel": {
+        "kodate": "5,610円〜",
+        "mansion": "4,180円〜"
+      },
       "contract": "3年（ずっとギガ得）",
       "construction": "41,250円（実質無料キャンペーン中）",
-      "campaign": "GMOとくとくBB経由で72,000円CB＋10ギガ追加20,000円",
-      "cashback": "最大72,000円",
-      "features": ["独自回線で混雑しにくい", "auスマートバリュー", "10Gプランあり"],
-      "usageScore": { "telework": 4, "game": 4, "video": 4, "cost": 2, "docomo": 1, "au": 5, "softbank": 1 },
+      "campaign": "GMOとくとくBB経由で72,000円CB＋10ギガ追加30,000円（2回受取）",
+      "cashback": "72,000円（10ギガ+30,000円）",
+      "features": [
+        "独自回線で混雑しにくい",
+        "auスマートバリュー",
+        "10Gプランあり"
+      ],
+      "usageScore": {
+        "telework": 4,
+        "game": 4,
+        "video": 4,
+        "cost": 2,
+        "docomo": 1,
+        "au": 5,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.au.com/internet/hikari/"
@@ -158,13 +292,28 @@
       "speedGbps": 1,
       "feeKodate": 5280,
       "feeMansion": 4180,
-      "feeLabel": { "kodate": "5,280円", "mansion": "4,180円" },
+      "feeLabel": {
+        "kodate": "5,280円",
+        "mansion": "4,180円"
+      },
       "contract": "2年",
       "construction": "最大22,000円（楽天モバイルセットで実質0円）",
       "campaign": "楽天モバイルセットで6ヶ月間月額0円＋永年毎月1,000ポイント還元",
       "cashback": "なし（ポイント還元中心）",
-      "features": ["全国対応", "楽天モバイルで6ヶ月無料", "楽天ポイント還元"],
-      "usageScore": { "telework": 3, "game": 2, "video": 4, "cost": 4, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "全国対応",
+        "楽天モバイルで6ヶ月無料",
+        "楽天ポイント還元"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 4,
+        "cost": 4,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://hikari.rakuten.co.jp/"
@@ -179,13 +328,28 @@
       "speedGbps": 1,
       "feeKodate": 4620,
       "feeMansion": 3520,
-      "feeLabel": { "kodate": "4,620円", "mansion": "3,520円" },
+      "feeLabel": {
+        "kodate": "4,620円",
+        "mansion": "3,520円"
+      },
       "contract": "縛りなし",
       "construction": "16,500円（工事費無料キャンペーン中）",
       "campaign": "キャッシュバックなし（その分月額が安い）",
       "cashback": "なし",
-      "features": ["業界最安値クラス", "縛りなし", "解約違約金なし"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 5, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "業界最安値クラス",
+        "縛りなし",
+        "解約違約金なし"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 5,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://enhikari.jp/"
@@ -200,13 +364,28 @@
       "speedGbps": 10,
       "feeKodate": 4758,
       "feeMansion": 3454,
-      "feeLabel": { "kodate": "4,758円", "mansion": "3,454円" },
+      "feeLabel": {
+        "kodate": "4,758円",
+        "mansion": "3,454円"
+      },
       "contract": "3年",
       "construction": "22,000円（月額割引で実質無料）",
-      "campaign": "最大60,000円CB＋他社違約金最大30,000円還元",
-      "cashback": "最大60,000円",
-      "features": ["au/UQモバイルセット割対応", "キャッシュバック充実", "セキュリティ無料"],
-      "usageScore": { "telework": 4, "game": 3, "video": 3, "cost": 3, "docomo": 1, "au": 3, "softbank": 1 },
+      "campaign": "1ギガ30,000円・10ギガ35,000円CB＋他社違約金最大30,000円還元",
+      "cashback": "1ギガ30,000円/10ギガ35,000円",
+      "features": [
+        "au/UQモバイルセット割対応",
+        "キャッシュバック充実",
+        "セキュリティ無料"
+      ],
+      "usageScore": {
+        "telework": 4,
+        "game": 3,
+        "video": 3,
+        "cost": 3,
+        "docomo": 1,
+        "au": 3,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://hikari.nifty.com/"
@@ -221,14 +400,29 @@
       "speedGbps": 4.2,
       "feeKodate": 5280,
       "feeMansion": 5280,
-      "feeLabel": { "kodate": "5,280円", "mansion": "5,280円" },
+      "feeLabel": {
+        "kodate": "5,280円",
+        "mansion": "5,280円"
+      },
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "71,280円（月々サポート36回で実質無料）",
       "campaign": "GMOとくとくBB経由でAmazonギフト券20,000円",
       "cashback": "20,000円相当",
-      "features": ["工事不要・コンセント挿すだけ", "ドコモスマホセット割最大1,100円/月", "データ無制限"],
-      "usageScore": { "telework": 4, "game": 3, "video": 4, "cost": 3, "docomo": 5, "au": 1, "softbank": 1 },
+      "features": [
+        "工事不要・コンセント挿すだけ",
+        "ドコモスマホセット割最大1,100円/月",
+        "データ無制限"
+      ],
+      "usageScore": {
+        "telework": 4,
+        "game": 3,
+        "video": 4,
+        "cost": 3,
+        "docomo": 5,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.docomo.ne.jp/home_5g/"
@@ -243,14 +437,29 @@
       "speedGbps": 2.1,
       "feeKodate": 5368,
       "feeMansion": 5368,
-      "feeLabel": { "kodate": "5,368円", "mansion": "5,368円" },
+      "feeLabel": {
+        "kodate": "5,368円",
+        "mansion": "5,368円"
+      },
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "71,280円（月月割48回で実質無料）",
       "campaign": "代理店経由で30,000〜40,000円CB",
       "cashback": "最大40,000円",
-      "features": ["工事不要", "おうち割光セット対応", "データ無制限"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 2, "docomo": 1, "au": 1, "softbank": 5 },
+      "features": [
+        "工事不要",
+        "おうち割光セット対応",
+        "データ無制限"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 2,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 5
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.softbank.jp/internet/air/"
@@ -265,14 +474,29 @@
       "speedGbps": 4.2,
       "feeKodate": 4807,
       "feeMansion": 4807,
-      "feeLabel": { "kodate": "初月1,375円〜", "mansion": "初月1,375円〜" },
+      "feeLabel": {
+        "kodate": "初月1,375円〜",
+        "mansion": "初月1,375円〜"
+      },
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "27,720円（24回分割で実質無料）",
       "campaign": "最大54,000円CB（乗り換え含む）＋他社違約金補填",
       "cashback": "最大54,000円",
-      "features": ["工事不要", "au/UQモバイルセット割", "データ無制限"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 3, "docomo": 1, "au": 4, "softbank": 1 },
+      "features": [
+        "工事不要",
+        "au/UQモバイルセット割",
+        "データ無制限"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 3,
+        "docomo": 1,
+        "au": 4,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://gmobb.jp/wimax/"
@@ -287,14 +511,29 @@
       "speedGbps": 2.1,
       "feeKodate": 4840,
       "feeMansion": 4840,
-      "feeLabel": { "kodate": "4,840円", "mansion": "4,840円" },
+      "feeLabel": {
+        "kodate": "4,840円",
+        "mansion": "4,840円"
+      },
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "41,580円（48回分割・楽天カードで実質無料）",
       "campaign": "最初6ヶ月0円＋20,000ポイント還元",
       "cashback": "20,000ポイント",
-      "features": ["工事不要", "6ヶ月間月額0円", "楽天モバイルセットで毎月1,000pt"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 3, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "工事不要",
+        "6ヶ月間月額0円",
+        "楽天モバイルセットで毎月1,000pt"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 3,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応（楽天回線エリア）",
       "url": "https://network.mobile.rakuten.co.jp/internet/turbo/"
@@ -309,14 +548,29 @@
       "speedGbps": 4.2,
       "feeKodate": 5170,
       "feeMansion": 5170,
-      "feeLabel": { "kodate": "5,170円", "mansion": "5,170円" },
+      "feeLabel": {
+        "kodate": "5,170円",
+        "mansion": "5,170円"
+      },
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "48,600円（36回分割・毎月割で実質無料）",
       "campaign": "最大10,000円au PAY還元＋乗り換え最大30,000円還元",
       "cashback": "最大30,000円相当",
-      "features": ["工事不要", "auスマートバリュー対応", "5Gルーター割-880円/月"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 2, "docomo": 1, "au": 5, "softbank": 1 },
+      "features": [
+        "工事不要",
+        "auスマートバリュー対応",
+        "5Gルーター割-880円/月"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 2,
+        "docomo": 1,
+        "au": 5,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.au.com/mobile/product/data/hws17/"
@@ -331,14 +585,29 @@
       "speedGbps": 4.2,
       "feeKodate": 4928,
       "feeMansion": 4928,
-      "feeLabel": { "kodate": "初月〜6ヶ月390円→以降3,773円", "mansion": "初月〜6ヶ月390円→以降3,773円" },
+      "feeLabel": {
+        "kodate": "初月〜6ヶ月390円→以降3,773円",
+        "mansion": "初月〜6ヶ月390円→以降3,773円"
+      },
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "27,720円（24回分割で実質無料）",
       "campaign": "鬼安キャンペーン6ヶ月390円＋最大103,000円CB（優待コード適用時）",
       "cashback": "最大103,000円",
-      "features": ["6ヶ月間月額390円", "違約金なし", "とくとくBB光への乗換無料"],
-      "usageScore": { "telework": 3, "game": 2, "video": 3, "cost": 4, "docomo": 1, "au": 4, "softbank": 1 },
+      "features": [
+        "6ヶ月間月額390円",
+        "違約金なし",
+        "とくとくBB光への乗換無料"
+      ],
+      "usageScore": {
+        "telework": 3,
+        "game": 2,
+        "video": 3,
+        "cost": 4,
+        "docomo": 1,
+        "au": 4,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://gmobb.jp/gmohomewifi/"
@@ -353,15 +622,30 @@
       "speedGbps": 0.15,
       "feeKodate": 3278,
       "feeMansion": 3278,
-      "feeLabel": { "kodate": "1,078円〜3,278円", "mansion": "1,078円〜3,278円" },
+      "feeLabel": {
+        "kodate": "1,078円〜3,278円",
+        "mansion": "1,078円〜3,278円"
+      },
       "contract": "縛りなし",
       "construction": "不要",
       "terminal": "Rakuten WiFi Pocket Platinum 1円（同時申込時）",
       "campaign": "端末1円＋利用量に応じて最大1,500ポイント還元",
       "cashback": "端末10,819円引き",
       "dataCapacity": "無制限（段階制: 3GB/20GB/無制限）",
-      "features": ["段階制料金", "データ無制限", "Rakuten Link通話無料"],
-      "usageScore": { "telework": 2, "game": 1, "video": 3, "cost": 5, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "段階制料金",
+        "データ無制限",
+        "Rakuten Link通話無料"
+      ],
+      "usageScore": {
+        "telework": 2,
+        "game": 1,
+        "video": 3,
+        "cost": 5,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応（楽天回線＋パートナー回線）",
       "url": "https://network.mobile.rakuten.co.jp/"
@@ -376,15 +660,30 @@
       "speedGbps": 2.4,
       "feeKodate": 4066,
       "feeMansion": 4066,
-      "feeLabel": { "kodate": "4,066円", "mansion": "4,066円" },
+      "feeLabel": {
+        "kodate": "4,066円",
+        "mansion": "4,066円"
+      },
       "contract": "縛りなし",
       "construction": "不要",
       "terminal": "28,800円（分割払い可）",
       "campaign": "時期により端末値引きあり",
       "cashback": "なし",
       "dataCapacity": "7GB（アドバンスオプション+684円/月で実質無制限）",
-      "features": ["ソフトバンク回線で安定", "5G対応端末あり", "アドバンスで無制限"],
-      "usageScore": { "telework": 2, "game": 1, "video": 2, "cost": 2, "docomo": 1, "au": 1, "softbank": 3 },
+      "features": [
+        "ソフトバンク回線で安定",
+        "5G対応端末あり",
+        "アドバンスで無制限"
+      ],
+      "usageScore": {
+        "telework": 2,
+        "game": 1,
+        "video": 2,
+        "cost": 2,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 3
+      },
       "areas": "all",
       "areaNote": "全国対応",
       "url": "https://www.ymobile.jp/plan/data/"
@@ -399,15 +698,30 @@
       "speedGbps": 0.15,
       "feeKodate": 4103,
       "feeMansion": 4103,
-      "feeLabel": { "kodate": "2,178円〜4,818円", "mansion": "2,178円〜4,818円" },
+      "feeLabel": {
+        "kodate": "2,178円〜4,818円",
+        "mansion": "2,178円〜4,818円"
+      },
       "contract": "縛りなし",
       "construction": "不要",
       "terminal": "レンタル無料（解約時返却）",
       "campaign": "Go!Go!キャンペーンで最大5ヶ月間月額割引",
       "cashback": "なし",
       "dataCapacity": "10GB/30GB/60GB/90GBから選択",
-      "features": ["縛りなし・違約金0円", "端末レンタル無料", "データチャージ可能"],
-      "usageScore": { "telework": 2, "game": 1, "video": 2, "cost": 4, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "縛りなし・違約金0円",
+        "端末レンタル無料",
+        "データチャージ可能"
+      ],
+      "usageScore": {
+        "telework": 2,
+        "game": 1,
+        "video": 2,
+        "cost": 4,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応（クラウドSIM）",
       "url": "https://shibarinashi-wifi.jp/"
@@ -422,15 +736,30 @@
       "speedGbps": 0.15,
       "feeKodate": 3828,
       "feeMansion": 3828,
-      "feeLabel": { "kodate": "3,828円", "mansion": "3,828円" },
+      "feeLabel": {
+        "kodate": "3,828円",
+        "mansion": "3,828円"
+      },
       "contract": "端末レンタル最低24ヶ月",
       "construction": "不要",
       "terminal": "レンタル無料（24ヶ月以内解約で10,780円違約金）",
       "campaign": "4ヶ月間月額0円＋19,000ポイントプレゼント",
       "cashback": "19,000円相当ポイント",
       "dataCapacity": "100GB",
-      "features": ["100GB大容量", "4ヶ月0円", "30日間お試し期間"],
-      "usageScore": { "telework": 2, "game": 1, "video": 3, "cost": 3, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "100GB大容量",
+        "4ヶ月0円",
+        "30日間お試し期間"
+      ],
+      "usageScore": {
+        "telework": 2,
+        "game": 1,
+        "video": 3,
+        "cost": 3,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応（クラウドSIM）",
       "url": "https://thewifi.co.jp/"
@@ -445,15 +774,30 @@
       "speedGbps": 0.15,
       "feeKodate": 3828,
       "feeMansion": 3828,
-      "feeLabel": { "kodate": "980円〜3,828円", "mansion": "980円〜3,828円" },
+      "feeLabel": {
+        "kodate": "980円〜3,828円",
+        "mansion": "980円〜3,828円"
+      },
       "contract": "2年（スタンダード）/ 縛りなし（フリー）",
       "construction": "不要",
       "terminal": "レンタル無料（未返却時19,800円）",
       "campaign": "スタンダードプラン初月〜3ヶ月目大幅割引",
       "cashback": "なし",
       "dataCapacity": "30GB/50GB/100GBから選択",
-      "features": ["初月980円〜の大幅割引", "縛りなしプランあり", "海外利用対応"],
-      "usageScore": { "telework": 2, "game": 1, "video": 2, "cost": 4, "docomo": 1, "au": 1, "softbank": 1 },
+      "features": [
+        "初月980円〜の大幅割引",
+        "縛りなしプランあり",
+        "海外利用対応"
+      ],
+      "usageScore": {
+        "telework": 2,
+        "game": 1,
+        "video": 2,
+        "cost": 4,
+        "docomo": 1,
+        "au": 1,
+        "softbank": 1
+      },
       "areas": "all",
       "areaNote": "全国対応（クラウドSIM）",
       "url": "https://zeus-wifi.jp/"
@@ -468,15 +812,30 @@
       "speedGbps": 0.15,
       "feeKodate": 0,
       "feeMansion": 0,
-      "feeLabel": { "kodate": "月額なし（買い切り）", "mansion": "月額なし（買い切り）" },
+      "feeLabel": {
+        "kodate": "月額なし（買い切り）",
+        "mansion": "月額なし（買い切り）"
+      },
       "contract": "なし（端末買い切り）",
       "construction": "不要",
       "terminal": "端末+ギガセット 11,980円〜25,980円",
       "campaign": "特になし",
       "cashback": "なし",
       "dataCapacity": "チャージ式（5GB〜無制限/30日）",
-      "features": ["月額不要の買い切り型", "契約・返却不要", "海外136カ国対応"],
-      "usageScore": { "telework": 1, "game": 1, "video": 1, "cost": 3, "docomo": 1, "au": 1, "softback": 1 },
+      "features": [
+        "月額不要の買い切り型",
+        "契約・返却不要",
+        "海外136カ国対応"
+      ],
+      "usageScore": {
+        "telework": 1,
+        "game": 1,
+        "video": 1,
+        "cost": 3,
+        "docomo": 1,
+        "au": 1,
+        "softback": 1
+      },
       "areas": "all",
       "areaNote": "全国対応（docomo/au/SoftBank回線）",
       "url": "https://seegrammobile.com/"
