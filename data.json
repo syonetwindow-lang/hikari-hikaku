@@ -17,8 +17,8 @@
       },
       "contract": "36か月（3年単位で自動更新）",
       "construction": "55,000円（36ヶ月分割割引で実質無料）",
-      "campaign": "戸建て・39戸以下の集合住宅40,000円／40戸以上のマンション30,000円キャッシュバック（2回受取・申請が必要）",
-      "cashback": "戸建て40,000円/マンション30,000円",
+      "campaign": "現金キャッシュバック 戸建て・39戸以下の集合住宅40,000円／40戸以上のマンション30,000円（開通11か月後と17か月後の2回・申請が必要）",
+      "cashback": "戸建て・39戸以下の集合住宅40,000円／40戸以上のマンション30,000円",
       "features": [
         "独自回線で超高速",
         "ゲーム・低遅延に強い",
@@ -64,7 +64,11 @@
       "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQJ+FXXY96+2VMU+63WO2",
       "adminFee": 6050,
       "planName": "NURO 光（2026-09-01提供開始の新プラン）",
-      "_note": "2026-09-01提供開始の新プランに更新（2026-09-08）。旧プランの月額5,500/3,850円・CB75,000/45,000円・工事費44,000円は受付終了。正本は data/nuro_fact_table.json"
+      "_note": "2026-09-01提供開始の新プランに更新（2026-09-08）。旧プランの月額5,500/3,850円・CB75,000/45,000円・工事費44,000円は受付終了。正本は data/nuro_fact_table.json",
+      "linkType": "a8",
+      "a8Program": "FXXY96",
+      "cbVerified": true,
+      "cbSource": "data/nuro_fact_table.json nuro_affiliate_benefits（A8特設ページ実取得）"
     },
     {
       "id": "gmobb",
@@ -82,8 +86,8 @@
       },
       "contract": "縛りなし",
       "construction": "最大26,400円（36回分割割引で実質無料）",
-      "campaign": "1ギガ新規42,000円CB・10ギガ新規70,000円CB＋他社違約金補填最大60,000円",
-      "cashback": "最大70,000円",
+      "campaign": "本ページ限定で1ギガ5,000円・10ギガ25,000円キャッシュバック。優待コード適用で1ギガ最大42,000円・10ギガ最大60,000円（コード入力が条件）",
+      "cashback": "1ギガ5,000円／10ギガ25,000円",
       "features": [
         "縛りなし",
         "途中値上げなし",
@@ -100,7 +104,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://gmobb.jp/service/gmohikari/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z4RS8+4KX3CI+50+6MF8WY",
+      "linkType": "a8",
+      "a8Program": "4KX3CI",
+      "cbVerified": true,
+      "cbSource": "台帳 GMOとくとくBB光 channels.a8_lp_20260901（条件なし基本額）"
     },
     {
       "id": "docomo",
@@ -118,8 +126,8 @@
       },
       "contract": "2年",
       "construction": "22,000円（キャンペーンで実質無料）",
-      "campaign": "GMOとくとくBB経由で1ギガ49,500円・10ギガ53,500円CB＋v6プラス対応ルーター無料",
-      "cashback": "1ギガ49,500円/10ギガ53,500円",
+      "campaign": "GMOとくとくBB窓口。ドコモ光のみの申込で10,000円。Amazonプライム等のオプション同時申込で段階的に増額し最大38,000円",
+      "cashback": "10,000円（ドコモ光のみ申込の場合）",
       "features": [
         "全国対応",
         "ドコモセット割最大1,100円/月",
@@ -136,7 +144,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.nttdocomo.co.jp/hikari/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQK+3YW1YQ+50+54KL8Y",
+      "linkType": "a8",
+      "a8Program": "3YW1YQ",
+      "cbVerified": true,
+      "cbSource": "台帳 ドコモ光 channels.a8_lp_20260901.cashback_tiers（条件なし基本額）"
     },
     {
       "id": "softbank",
@@ -154,8 +166,8 @@
       },
       "contract": "2年",
       "construction": "最大31,680円（実質無料キャンペーン中）",
-      "campaign": "1ギガ40,000円・10ギガ50,000円CB＋他社違約金最大100,000円還元",
-      "cashback": "1ギガ40,000円/10ギガ50,000円",
+      "campaign": "GMOとくとくBB窓口で1ギガ36,000円・10ギガ46,000円キャッシュバック＋工事費割引キャンペーン",
+      "cashback": "1ギガ36,000円／10ギガ46,000円",
       "features": [
         "全国対応",
         "おうち割光セット",
@@ -172,7 +184,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.softbank.jp/internet/hikari/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQK+3UQ0QA+50+740LUA",
+      "linkType": "a8",
+      "a8Program": "3UQ0QA",
+      "cbVerified": true,
+      "cbSource": "台帳 ソフトバンク光 plans.cashback_total"
     },
     {
       "id": "biglobe",
@@ -190,8 +206,8 @@
       },
       "contract": "3年",
       "construction": "28,600円（分割割引で実質無料）",
-      "campaign": "1ギガ40,000円・10ギガ55,000円CB＋他社違約金最大40,000円還元",
-      "cashback": "1ギガ40,000円/10ギガ55,000円",
+      "campaign": "1ギガ35,000円・10ギガ55,000円キャッシュバック（12カ月目・受け取り手続きが必要）。別途「解約金サポート特典」で他社解約金を最大40,000円還元",
+      "cashback": "1ギガ35,000円／10ギガ55,000円",
       "features": [
         "全国対応",
         "auスマートバリュー対応",
@@ -208,7 +224,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://join.biglobe.ne.jp/mobile/hikari/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQK+16VZM+B4+2N9KIA",
+      "linkType": "a8",
+      "a8Program": "16VZM",
+      "cbVerified": true,
+      "cbSource": "台帳 ビッグローブ光 channels.official_20260901（条件なし基本額）"
     },
     {
       "id": "excite",
@@ -244,7 +264,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://bb.excite.co.jp/exmec/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3ZLT7C+BA1PNU+7JY+2NC53M",
+      "linkType": "a8",
+      "a8Program": "BA1PNU",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "au",
@@ -262,8 +286,8 @@
       },
       "contract": "3年（ずっとギガ得）",
       "construction": "41,250円（実質無料キャンペーン中）",
-      "campaign": "GMOとくとくBB経由で72,000円CB＋10ギガ追加30,000円（2回受取）",
-      "cashback": "72,000円（10ギガ+30,000円）",
+      "campaign": "GMOとくとくBB窓口で全員30,000円キャッシュバック。他社からの乗り換えは「auひかり新スタートサポート」で別途還元",
+      "cashback": "30,000円",
       "features": [
         "独自回線で混雑しにくい",
         "auスマートバリュー",
@@ -280,7 +304,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.au.com/internet/hikari/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2ZIQ+BPIX2Q+50+64ALJM",
+      "linkType": "a8",
+      "a8Program": "BPIX2Q",
+      "cbVerified": true,
+      "cbSource": "台帳 auひかり plans.cashback_total"
     },
     {
       "id": "rakuten",
@@ -316,7 +344,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://hikari.rakuten.co.jp/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z97VE+3CV0KY+5410+5YRHE",
+      "linkType": "a8",
+      "a8Program": "3CV0KY",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "en",
@@ -352,7 +384,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://enhikari.jp/"
+      "url": "https://enhikari.jp/",
+      "linkType": "official",
+      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "nifty",
@@ -362,16 +398,16 @@
       "tag": "CB充実",
       "speedLabel": "最大10Gbps",
       "speedGbps": 10,
-      "feeKodate": 4758,
-      "feeMansion": 3454,
+      "feeKodate": 5720,
+      "feeMansion": 4378,
       "feeLabel": {
-        "kodate": "4,758円",
-        "mansion": "3,454円"
+        "kodate": "5,720円〜",
+        "mansion": "4,378円〜"
       },
       "contract": "3年",
       "construction": "22,000円（月額割引で実質無料）",
-      "campaign": "1ギガ30,000円・10ギガ35,000円CB＋他社違約金最大30,000円還元",
-      "cashback": "1ギガ30,000円/10ギガ35,000円",
+      "campaign": "現金キャッシュバックは無し。3年プラン（N）1ギガの新規ポイント特典としてホームタイプ34,000P・マンションタイプ31,000P。他社解約金の還元もポイント",
+      "cashback": "なし（ニフティポイント特典）",
       "features": [
         "au/UQモバイルセット割対応",
         "キャッシュバック充実",
@@ -388,7 +424,12 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://hikari.nifty.com/"
+      "url": "https://setsuzoku.nifty.com/niftyhikari/",
+      "linkType": "official",
+      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "_fee_note": "22カ月目以降の額。開通月0円・2〜21カ月目は戸建4,620円/集合3,278円",
+      "cbVerified": true,
+      "cbSource": "https://setsuzoku.nifty.com/niftyhikari/（2026-09-08実取得）"
     },
     {
       "id": "docomo_home5g",
@@ -425,7 +466,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.docomo.ne.jp/home_5g/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQK+1823JM+50+6S3XQQ",
+      "linkType": "a8",
+      "a8Program": "1823JM",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "softbank_air",
@@ -462,7 +507,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.softbank.jp/internet/air/"
+      "url": "https://www.softbank.jp/internet/air/",
+      "linkType": "official",
+      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "wimax",
@@ -481,8 +530,8 @@
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "27,720円（24回分割で実質無料）",
-      "campaign": "最大54,000円CB（乗り換え含む）＋他社違約金補填",
-      "cashback": "最大54,000円",
+      "campaign": "GMOとくとくBB WiMAXで30,000円キャッシュバック。優待コード適用で48,000円へ増額（コード入力が条件）",
+      "cashback": "30,000円",
       "features": [
         "工事不要",
         "au/UQモバイルセット割",
@@ -499,7 +548,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://gmobb.jp/wimax/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z31VT+1VA04Y+50+3K5JYQ",
+      "linkType": "a8",
+      "a8Program": "1VA04Y",
+      "cbVerified": true,
+      "cbSource": "台帳 GMOとくとくBB WiMAX plans.WiMAX +5G.cashback_total"
     },
     {
       "id": "rakuten_turbo",
@@ -536,7 +589,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応（楽天回線エリア）",
-      "url": "https://network.mobile.rakuten.co.jp/internet/turbo/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2WDP+7CXWZ6+5410+BWVTE",
+      "linkType": "a8",
+      "a8Program": "7CXWZ6",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "au_home5g",
@@ -573,7 +630,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.au.com/mobile/product/data/hws17/"
+      "url": "https://www.au.com/mobile/product/data/hws17/",
+      "linkType": "official",
+      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "gmobb_home",
@@ -592,8 +653,8 @@
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "27,720円（24回分割で実質無料）",
-      "campaign": "鬼安キャンペーン6ヶ月390円＋最大103,000円CB（優待コード適用時）",
-      "cashback": "最大103,000円",
+      "campaign": "とくとくBBホームWi-Fiで20,000円キャッシュバック。契約事務手数料無料・違約金なし",
+      "cashback": "20,000円",
       "features": [
         "6ヶ月間月額390円",
         "違約金なし",
@@ -610,7 +671,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://gmobb.jp/gmohomewifi/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2XYK+GHL6WI+50+7M16LU",
+      "linkType": "a8",
+      "a8Program": "GHL6WI",
+      "cbVerified": true,
+      "cbSource": "台帳 とくとくBBホームWi-Fi plans.ホームルーター.cashback_total"
     },
     {
       "id": "rakuten_mobile",
@@ -648,7 +713,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応（楽天回線＋パートナー回線）",
-      "url": "https://network.mobile.rakuten.co.jp/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z31VT+691VG2+399O+6EU6Q",
+      "linkType": "a8",
+      "a8Program": "691VG2",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "ymobile_wifi",
@@ -686,7 +755,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.ymobile.jp/plan/data/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z6RWQ+3TJ5IQ+424K+BXIYQ",
+      "linkType": "a8",
+      "a8Program": "3TJ5IQ",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "shibarinashi",
@@ -724,7 +797,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応（クラウドSIM）",
-      "url": "https://shibarinashi-wifi.jp/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z31VT+198YR6+47FO+626XT",
+      "linkType": "a8",
+      "a8Program": "198YR6",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "thewifi",
@@ -762,7 +839,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応（クラウドSIM）",
-      "url": "https://thewifi.co.jp/"
+      "url": "https://thewifi.co.jp/",
+      "linkType": "official",
+      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "zeus",
@@ -800,7 +881,11 @@
       },
       "areas": "all",
       "areaNote": "全国対応（クラウドSIM）",
-      "url": "https://zeus-wifi.jp/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z973I+9GJYSY+4ZW4+5YRHE",
+      "linkType": "a8",
+      "a8Program": "9GJYSY",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
     {
       "id": "cheetah",
@@ -838,7 +923,12 @@
       },
       "areas": "all",
       "areaNote": "全国対応（docomo/au/SoftBank回線）",
-      "url": "https://seegrammobile.com/"
+      "url": "https://px.a8.net/svt/ejp?a8mat=4516ZD+9VFV8Q+5MEO+5YRHE",
+      "linkType": "a8",
+      "a8Program": "9VFV8Q",
+      "cbVerified": false,
+      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     }
-  ]
+  ],
+  "_note": "申込リンクはA8に統一（2026-09-08）。linkType=a8 はアフィリエイトリンク、linkType=official はA8の案件が無いため公式サイトへのリンク。cashback は**その窓口の条件なし基本額**で揃えてある（『最大◯円』は条件付きなので使わない）。cbVerified=false は台帳に根拠が無く未確認の値。正本は data/provider_factcheck.json と data/affiliate_links.json で、更新は scripts/sync_hikaku_tool_links.py"
 }
