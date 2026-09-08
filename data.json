@@ -386,7 +386,7 @@
       "areaNote": "全国対応",
       "url": "https://enhikari.jp/",
       "linkType": "official",
-      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "_linkNote": "A8にこの社の案件が無いため公式サイトへリンクする（2026-09-08にA8のキーワード検索で確認）",
       "cbVerified": false,
       "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
@@ -424,12 +424,13 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://setsuzoku.nifty.com/niftyhikari/",
-      "linkType": "official",
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z97VE+3MZDV6+447K+BWVTE",
+      "linkType": "a8",
       "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
       "_fee_note": "22カ月目以降の額。開通月0円・2〜21カ月目は戸建4,620円/集合3,278円",
       "cbVerified": true,
-      "cbSource": "https://setsuzoku.nifty.com/niftyhikari/（2026-09-08実取得）"
+      "cbSource": "https://setsuzoku.nifty.com/niftyhikari/（2026-09-08実取得）",
+      "a8Program": "3MZDV6"
     },
     {
       "id": "docomo_home5g",
@@ -489,8 +490,8 @@
       "contract": "縛りなし",
       "construction": "工事不要",
       "terminal": "71,280円（月月割48回で実質無料）",
-      "campaign": "代理店経由で30,000〜40,000円CB",
-      "cashback": "最大40,000円",
+      "campaign": "GMOとくとくBB窓口。Airターミナル6を購入して新規申込で42,000円キャッシュバック。申込から3日以内の事前情報登録完了でさらに8,000円増額（最大50,000円）。端末レンタルは対象外",
+      "cashback": "42,000円",
       "features": [
         "工事不要",
         "おうち割光セット対応",
@@ -507,11 +508,12 @@
       },
       "areas": "all",
       "areaNote": "全国対応",
-      "url": "https://www.softbank.jp/internet/air/",
-      "linkType": "official",
+      "url": "https://px.a8.net/svt/ejp?a8mat=3Z2YQK+3UQ0QA+50+744W5U",
+      "linkType": "a8",
       "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
-      "cbVerified": false,
-      "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
+      "cbVerified": true,
+      "cbSource": "https://gmobb.jp/service/softbankair/campaign/ の特典表（2026-09-08実取得）",
+      "a8Program": "3UQ0QA"
     },
     {
       "id": "wimax",
@@ -632,7 +634,7 @@
       "areaNote": "全国対応",
       "url": "https://www.au.com/mobile/product/data/hws17/",
       "linkType": "official",
-      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "_linkNote": "A8にこの社の案件が無いため公式サイトへリンクする（2026-09-08にA8のキーワード検索で確認）",
       "cbVerified": false,
       "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
@@ -841,7 +843,7 @@
       "areaNote": "全国対応（クラウドSIM）",
       "url": "https://thewifi.co.jp/",
       "linkType": "official",
-      "_linkNote": "A8の案件が無いため公式サイトへリンクする（2026-09-08 しょうさん判断）",
+      "_linkNote": "A8にこの社の案件が無いため公式サイトへリンクする（2026-09-08にA8のキーワード検索で確認）",
       "cbVerified": false,
       "cbSource": "未確認。台帳に条件なし基本額の記載が無い"
     },
