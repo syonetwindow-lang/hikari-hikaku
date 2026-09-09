@@ -3,35 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>光回線 比較ツール【2026年最新】エリア・予算・用途で選ぶ | ネットの窓口</title>
+  <title>ネット回線 診断・比較ツール【2026年最新】エリア・予算・用途で選ぶ | ネットの窓口</title>
 
   <!-- SEO -->
-  <meta name="description" content="光回線をエリア（都道府県）・月額予算・用途（テレワーク・ゲーム・動画）で絞り込んで比較できる無料ツール。NURO光・ドコモ光・auひかり・SoftBank光など8社を一覧比較。おすすめ順・月額順・速度順で並び替えも可能。">
-  <meta name="keywords" content="光回線,比較,おすすめ,NURO光,ドコモ光,auひかり,SoftBank光,楽天ひかり,月額,速度,エリア">
+  <meta name="description" content="ネット回線をエリア（都道府県）・月額予算・用途・工事可否・相談理由で診断できる無料ツール。NURO光・BB.excite光 MEC光・ホームルーター・モバイルWiFiまで比較。">
+  <meta name="keywords" content="光回線,インターネット回線,診断,比較,おすすめ,NURO光,BB.excite光,ホームルーター,モバイルWiFi,月額,速度,エリア">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://syonetwindow-lang.github.io/hikari-hikaku/">
 
   <!-- OGP（SNSシェア用） -->
   <meta property="og:type"        content="website">
-  <meta property="og:title"       content="光回線 比較ツール【2026年最新】| ネットの窓口">
-  <meta property="og:description" content="エリア・予算・用途で光回線を無料比較。8社を一覧比較できます。">
+  <meta property="og:title"       content="ネット回線 診断・比較ツール【2026年最新】| ネットの窓口">
+  <meta property="og:description" content="エリア・予算・用途・工事可否でネット回線を無料診断。">
   <meta property="og:url"         content="https://syonetwindow-lang.github.io/hikari-hikaku/">
   <meta property="og:site_name"   content="ネットの窓口">
   <meta property="og:locale"      content="ja_JP">
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary">
-  <meta name="twitter:title"       content="光回線 比較ツール【2026年最新】| ネットの窓口">
-  <meta name="twitter:description" content="エリア・予算・用途で光回線を無料比較。8社を一覧比較できます。">
+  <meta name="twitter:title"       content="ネット回線 診断・比較ツール【2026年最新】| ネットの窓口">
+  <meta name="twitter:description" content="エリア・予算・用途・工事可否でネット回線を無料診断。">
 
   <!-- 構造化データ（JSON-LD） -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "光回線 比較ツール",
+    "name": "ネット回線 診断・比較ツール",
     "url": "https://syonetwindow-lang.github.io/hikari-hikaku/",
-    "description": "光回線をエリア・月額予算・用途で絞り込んで比較できる無料ツール",
+    "description": "ネット回線をエリア・月額予算・用途・工事可否で診断できる無料ツール",
     "applicationCategory": "UtilitiesApplication",
     "inLanguage": "ja",
     "publisher": {
@@ -201,8 +201,10 @@
     select:focus { outline: none; border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(244,228,0,.25); }
 
     .usage-checks { display: flex; flex-wrap: wrap; gap: 8px; }
-    .usage-check { display: none; }
-    .usage-check + label {
+    .usage-check,
+    .complaint-check { display: none; }
+    .usage-check + label,
+    .complaint-check + label {
       display: inline-flex;
       align-items: center;
       gap: 5px;
@@ -217,7 +219,8 @@
       background: #fff;
       color: var(--text);
     }
-    .usage-check:checked + label {
+    .usage-check:checked + label,
+    .complaint-check:checked + label {
       background: var(--yellow);
       border-color: var(--yellow);
       color: var(--brown);
@@ -287,6 +290,80 @@
     }
     .results-count { font-size: .9rem; color: var(--muted); }
     .results-count strong { color: var(--brown); font-size: 1.1rem; font-weight: 800; }
+
+    .diagnosis-panel {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--yellow);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .diagnosis-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .diagnosis-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--yellow);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .diagnosis-title {
+      color: var(--brown);
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+    .diagnosis-lead {
+      color: var(--muted);
+      font-size: .84rem;
+      margin-top: 4px;
+    }
+    .diagnosis-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .diagnosis-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      padding: 12px;
+    }
+    .diagnosis-box h3 {
+      color: var(--brown);
+      font-size: .86rem;
+      margin-bottom: 8px;
+    }
+    .diagnosis-box ul {
+      padding-left: 1.1em;
+      font-size: .82rem;
+      color: var(--text);
+    }
+    .diagnosis-box li + li { margin-top: 5px; }
+    .article-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .article-links a {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: var(--pale-b);
+      color: var(--link);
+      font-size: .78rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
 
     .sort-row { display: flex; gap: 6px; flex-wrap: wrap; }
     .sort-btn {
@@ -521,6 +598,7 @@
     /* ── Responsive ── */
     @media (max-width: 540px) {
       .filter-grid { grid-template-columns: 1fr; }
+      .diagnosis-grid { grid-template-columns: 1fr; }
       .card-main { grid-template-columns: auto 1fr; }
       .card-price-col { display: none; }
       .tool-header h1 { font-size: 1.25rem; }
@@ -534,8 +612,8 @@
   <div class="header-inner">
     <img src="syo.png" alt="しょうのキャラクター" class="header-mascot">
     <div class="header-text">
-      <h1>光回線 比較ツール</h1>
-      <p>エリア・予算・用途から、あなたに合った光回線を見つけよう</p>
+      <h1>ネット回線 診断・比較ツール</h1>
+      <p>エリア・予算・用途・工事可否から、あなたに合ったネット回線を診断します</p>
     </div>
   </div>
 </div>
@@ -602,12 +680,70 @@
         </div>
       </div>
 
+      <!-- 相談理由 -->
+      <div class="filter-group">
+        <label><span class="step">5</span>相談理由</label>
+        <select id="sel-reason">
+          <option value="">近いものを選択</option>
+          <option value="moving">引っ越しで新しく契約したい</option>
+          <option value="speed">今の回線が遅い・不安定</option>
+          <option value="cheaper">月額を安くしたい</option>
+          <option value="first">初めてネットを契約する</option>
+          <option value="cashback">キャンペーンを逃したくない</option>
+          <option value="trouble">契約先や勧誘内容が不安</option>
+        </select>
+      </div>
+
+      <!-- 工事可否 -->
+      <div class="filter-group">
+        <label><span class="step">6</span>工事可否</label>
+        <select id="sel-construction">
+          <option value="unknown">まだ分からない</option>
+          <option value="can">工事できる</option>
+          <option value="existing">光コンセント・既存配線がある</option>
+          <option value="avoid">できれば工事したくない</option>
+          <option value="cannot">工事できない・許可が取れない</option>
+        </select>
+      </div>
+
+      <!-- 開通希望時期 -->
+      <div class="filter-group">
+        <label><span class="step">7</span>開通希望時期</label>
+        <select id="sel-timing">
+          <option value="undecided">未定・急がない</option>
+          <option value="urgent">すぐ使いたい</option>
+          <option value="month">1か月以内</option>
+          <option value="twomonths">2か月以内</option>
+        </select>
+      </div>
+
+      <!-- 現在の不満 -->
+      <div class="filter-group full">
+        <label><span class="step">8</span>現在の不満（複数選択可）</label>
+        <div class="usage-checks">
+          <input class="complaint-check" type="checkbox" id="c-night-slow" value="nightSlow">
+          <label for="c-night-slow">夜だけ遅い</label>
+          <input class="complaint-check" type="checkbox" id="c-wifi-range" value="wifiRange">
+          <label for="c-wifi-range">部屋まで届かない</label>
+          <input class="complaint-check" type="checkbox" id="c-expensive" value="expensive">
+          <label for="c-expensive">料金が高い</label>
+          <input class="complaint-check" type="checkbox" id="c-contract" value="contract">
+          <label for="c-contract">契約条件が分からない</label>
+          <input class="complaint-check" type="checkbox" id="c-cashback" value="cashback">
+          <label for="c-cashback">特典の受け取りが不安</label>
+          <input class="complaint-check" type="checkbox" id="c-sales" value="sales">
+          <label for="c-sales">勧誘された内容が不安</label>
+        </div>
+      </div>
+
     </div>
-    <button class="btn-compare" onclick="doCompare()">比較する →</button>
+    <button class="btn-compare" onclick="doCompare()">診断する →</button>
   </div>
 </div>
 
 <div class="results-wrap" id="results-section" style="display:none">
+
+  <div class="diagnosis-panel" id="diagnosis-panel"></div>
 
   <div class="results-meta">
     <div class="results-count" id="results-count"></div>
@@ -1593,6 +1729,25 @@ async function loadProviderData() {
 loadProviderData();
 
 const RANK_EMOJI = ['🥇', '🥈', '🥉', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣'];
+const FLETS_IDS = new Set(['gmobb', 'docomo', 'softbank', 'biglobe', 'excite', 'rakuten', 'en', 'nifty']);
+const ARTICLE_GUIDE = {
+  recommend: { title: 'おすすめ回線の全体比較', url: 'https://net-window.jp/internet-line-recommend/' },
+  nuro: { title: 'NURO光の評判', url: 'https://net-window.jp/nuro-hikari-reviews/' },
+  nuroConstruction: { title: 'NURO光の工事', url: 'https://net-window.jp/nuro-hikari-construction/' },
+  nuroMansion: { title: 'NURO光マンション', url: 'https://net-window.jp/nuro-hikari-mansion-review/' },
+  nuroCampaign: { title: 'NURO光キャンペーン', url: 'https://net-window.jp/nuro-hikari-campaign/' },
+  nuroCashback: { title: 'NURO光CB受取方法', url: 'https://net-window.jp/nuro-cashback-when/' },
+  excite: { title: 'BB.excite光 MEC光', url: 'https://net-window.jp/excite-mec-hikari-reviews/' },
+  homeRouter: { title: 'ホームルーター', url: 'https://net-window.jp/home-router/' },
+  mobileWifi: { title: 'モバイルWiFi', url: 'https://net-window.jp/recommend-mobile-wifi/' },
+  trouble: { title: 'ネット障害の対処法', url: 'https://net-window.jp/internet-failure-solution/' },
+  wifi: { title: 'Wi-Fi機器の見直し', url: 'https://net-window.jp/google-wifi/' },
+  rental: { title: '賃貸のネット契約手順', url: 'https://net-window.jp/rental-internet-contract-flow/' },
+  rentalRecommend: { title: '賃貸におすすめの回線', url: 'https://net-window.jp/rental-internet-recommend/' },
+  noConstruction: { title: '工事不要のネット回線', url: 'https://net-window.jp/internet-without-rental-construction/' },
+  sales: { title: 'ネット回線の勧誘対策', url: 'https://syonetwindow-lang.github.io/hikari-hikaku/internet-line-sales-call-check/' },
+  connect: { title: '開通までのつなぎ方', url: 'https://net-window.jp/optical-line-connect/' }
+};
 
 // ─────────────────────────────────────────────
 //  State
@@ -1601,6 +1756,7 @@ let _results  = [];
 let _sortMode = 'score';
 let _viewMode = 'card';
 let _houseType = '';
+let _lastCriteria = null;
 
 // ─────────────────────────────────────────────
 //  Budget slider
@@ -1625,9 +1781,14 @@ async function doCompare() {
   const house  = document.getElementById('sel-house').value;
   const budget = parseInt(rng.value);
   const usages = [...document.querySelectorAll('.usage-check:checked')].map(c => c.value);
+  const reason = document.getElementById('sel-reason').value;
+  const construction = document.getElementById('sel-construction').value;
+  const timing = document.getElementById('sel-timing').value;
+  const complaints = [...document.querySelectorAll('.complaint-check:checked')].map(c => c.value);
   _houseType = house;
+  _lastCriteria = { pref, house, budget, usages, reason, construction, timing, complaints };
 
-  const filtered = PROVIDERS.filter(p => {
+  let filtered = PROVIDERS.filter(p => {
     // エリアフィルター
     if (pref && p.areas !== 'all' && !p.areas.includes(pref)) return false;
     // 予算フィルター
@@ -1636,6 +1797,11 @@ async function doCompare() {
     return true;
   });
 
+  if (['cannot', 'avoid'].includes(construction)) {
+    const noConstructionList = filtered.filter(p => p.category === 'home_router' || p.category === 'mobile_wifi');
+    if (construction === 'cannot' && noConstructionList.length > 0) filtered = noConstructionList;
+  }
+
   // スコア計算
   _results = filtered.map(p => {
     let score = 50;
@@ -1643,6 +1809,16 @@ async function doCompare() {
     usages.forEach(u => { score += (p.usageScore[u] || 0) * 10; });
     // 速度ボーナス（ゲーム・テレワーク選択時）
     if ((usages.includes('game') || usages.includes('telework')) && p.speedGbps >= 10) score += 15;
+    if ((reason === 'speed' || complaints.includes('nightSlow')) && p.speedGbps >= 10) score += 18;
+    if (reason === 'cheaper' || complaints.includes('expensive')) score += (p.usageScore.cost || 0) * 8;
+    if (reason === 'cashback' || complaints.includes('cashback')) score += p.cashback && p.cashback !== 'なし' ? 12 : -6;
+    if (construction === 'can' && p.id === 'nuro') score += 14;
+    if (construction === 'existing' && FLETS_IDS.has(p.id)) score += 14;
+    if (construction === 'avoid' && p.category !== 'hikari') score += 20;
+    if (construction === 'cannot' && p.category !== 'hikari') score += 30;
+    if (timing === 'urgent' && p.category !== 'hikari') score += 18;
+    if (timing === 'urgent' && p.category === 'hikari') score -= 10;
+    if (house === 'mansion' && p.id === 'nuro') score += 6;
     // コスパボーナス
     const fee = house === 'mansion' ? p.feeMansion : p.feeKodate;
     score -= Math.max(0, (fee - 4000) / 100);
@@ -1691,10 +1867,11 @@ function setView(mode, btn) {
 function render() {
   const list = sorted();
   const maxScore = Math.max(...list.map(p => p.score), 1);
+  document.getElementById('diagnosis-panel').innerHTML = buildDiagnosis(list);
 
   // count
   document.getElementById('results-count').innerHTML =
-    `<strong>${list.length}</strong> 件の光回線が見つかりました`;
+    `<strong>${list.length}</strong> 件の候補が見つかりました`;
 
   // Cards
   if (list.length === 0) {
@@ -1790,9 +1967,95 @@ function render() {
     </table>
   </div>`;
 }
+
+function buildDiagnosis(list) {
+  const c = _lastCriteria || {};
+  const top = list[0];
+  const second = list[1];
+  const articles = pickArticles(c, top);
+  const route = getRouteLabel(top);
+  const timingNote = c.timing === 'urgent'
+    ? 'すぐ使いたい場合は、工事不要回線をつなぎに使うか、開通までの代替回線を先に確保してください。'
+    : '光回線を申し込む場合は、提供エリア確認と工事日調整を先に進めると迷いが減ります。';
+  const constructionNote = c.construction === 'cannot'
+    ? '工事許可が取れない条件なので、ホームルーター・モバイルWiFiを優先表示しています。'
+    : c.construction === 'avoid'
+      ? '工事を避けたい条件なので、工事不要回線を強めに評価しています。光回線も比較候補として残しています。'
+      : c.construction === 'existing'
+        ? '既存配線を使える可能性があるため、フレッツ光系の回線を高めに評価しています。'
+        : '工事できる前提なら、速度と実質負担のバランスでNURO光を優先候補にできます。';
+  const complaintNotes = [];
+  if ((c.complaints || []).includes('nightSlow')) complaintNotes.push('夜だけ遅い場合は、混雑しにくい独自回線・10ギガ対応・IPv6対応を優先。');
+  if ((c.complaints || []).includes('wifiRange')) complaintNotes.push('部屋まで届かない場合は、回線変更前にWi-FiルーターやメッシュWi-Fiも確認。');
+  if ((c.complaints || []).includes('sales')) complaintNotes.push('勧誘経由の契約は、月額・特典・解約金・工事費残債を公式情報で再確認。');
+  if ((c.complaints || []).includes('cashback')) complaintNotes.push('キャッシュバックは申請月・受取条件・メール到着先を申込前にメモ。');
+
+  return `
+    <div class="diagnosis-head">
+      <img src="syo.png" alt="" class="diagnosis-icon">
+      <div>
+        <div class="diagnosis-title">診断結果：${top ? `${route}なら「${top.name}」を第一候補にしてください` : '条件を少し広げて再診断してください'}</div>
+        <p class="diagnosis-lead">${constructionNote}</p>
+      </div>
+    </div>
+    <div class="diagnosis-grid">
+      <div class="diagnosis-box">
+        <h3>この条件での進め方</h3>
+        <ul>
+          <li>第一候補：${top ? top.name : '該当なし'}</li>
+          <li>第二候補：${second ? second.name : '条件を広げて再検索'}</li>
+          <li>${timingNote}</li>
+        </ul>
+      </div>
+      <div class="diagnosis-box">
+        <h3>申込前チェック</h3>
+        <ul>
+          <li>公式サイトで提供エリアと建物対応を確認</li>
+          <li>工事費・契約期間・解約金・特典申請月を確認</li>
+          <li>賃貸なら管理会社へ工事可否を確認</li>
+        </ul>
+      </div>
+      <div class="diagnosis-box">
+        <h3>注意点</h3>
+        <ul>
+          ${(complaintNotes.length ? complaintNotes : ['月額だけでなく、速度・工事可否・特典の受け取りやすさを合わせて判断。']).map(t => `<li>${t}</li>`).join('')}
+        </ul>
+      </div>
+      <div class="diagnosis-box">
+        <h3>次に読む記事</h3>
+        <div class="article-links">
+          ${articles.map(a => `<a href="${a.url}" target="_blank" rel="noopener">${a.title}</a>`).join('')}
+        </div>
+      </div>
+    </div>`;
+}
+
+function pickArticles(c, top) {
+  const keys = ['recommend'];
+  if (top && top.id === 'nuro') keys.push(c.house === 'mansion' ? 'nuroMansion' : 'nuro', 'nuroConstruction', 'nuroCampaign');
+  if (top && top.id === 'excite') keys.push('excite');
+  if (top && top.category === 'home_router') keys.push('homeRouter');
+  if (top && top.category === 'mobile_wifi') keys.push('mobileWifi');
+  if (c.reason === 'moving' || c.house === 'mansion') keys.push('rental', 'rentalRecommend');
+  if (['avoid', 'cannot'].includes(c.construction)) keys.push('noConstruction');
+  if (c.timing === 'urgent') keys.push('connect');
+  if ((c.complaints || []).includes('nightSlow')) keys.push('trouble');
+  if ((c.complaints || []).includes('wifiRange')) keys.push('wifi');
+  if ((c.complaints || []).includes('cashback')) keys.push('nuroCashback');
+  if ((c.complaints || []).includes('sales') || c.reason === 'trouble') keys.push('sales');
+  return [...new Set(keys)].slice(0, 6).map(k => ARTICLE_GUIDE[k]);
+}
+
+function getRouteLabel(provider) {
+  if (!provider) return '再診断';
+  if (provider.category === 'home_router') return '工事不要のホームルーター';
+  if (provider.category === 'mobile_wifi') return '持ち運べるモバイルWiFi';
+  if (FLETS_IDS.has(provider.id)) return '既存配線を活かす光回線';
+  return '速度重視の光回線';
+}
 </script>
 
-<footer style="background:var(--primary);color:#fff;text-align:center;padding:28px 20px;font-size:.82rem;line-height:1.8;margin-top:16px">
+<footer style="background:var(--brown);color:#fff;text-align:center;padding:28px 20px;font-size:.82rem;line-height:1.8;margin-top:16px">
   <p style="font-weight:700;font-size:.95rem;margin-bottom:8px">ネットの窓口</p>
   <p>光回線・インターネット回線の比較情報サイト</p>
   <p id="last-updated" style="opacity:.7;margin-top:6px;font-size:.78rem"></p>
